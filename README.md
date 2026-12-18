@@ -43,4 +43,4 @@ Projekat je trenutno u fazi planiranja i pripreme. Sadržaj repozitorijuma biće
 
 ## Autor
 
-Student – Numerički algoritmi i numerički softver (NANS)
+Nina Muždalo IN38-2024
