@@ -1,4 +1,3 @@
-# inflation-regression-analysis
 # Primena višestrukih regresionih modela za analizu faktora povezanih sa stopom inflacije u državama sveta
 
 ## Opis projekta
